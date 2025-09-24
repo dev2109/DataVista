@@ -1,0 +1,9 @@
+OrderID,Product,Category,Price,Quantity,Date
+1001,Sneakers,Footwear,59.99,2.0,2024-05-01
+1002,T-Shirt,Clothing,15.99,3.0,2024-05-01
+1003,,Clothing,12.99,1.0,2024-05-02
+1004,Backpack,Accessories,39.99,,2024-05-02
+1005,Sneakers,Footwear,59.99,2.0,2024-05-01
+1006,Laptop Bag,Accessories,45.5,1.0,2024-05-03
+1007,T-Shirt,Clothing,,2.0,2024-05-03
+1008,Cap,Accessories,9.99,5.0,
